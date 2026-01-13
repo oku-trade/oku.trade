@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-To report a security issue with Oku Trade or the Oku Trade MiniApp, please [open a security advisory](https://github.com/oku-trade/oku.trade/security/advisories/new) on GitHub with a detailed description of the issue, the steps you took to create the issue.
+To report a security issue with Oku Trade or the Oku Trade MiniApp, please [open a security advisory](https://github.com/oku-trade/oku.trade/security/advisories/new) on GitHub with a detailed description of the issue and the steps you took to create the issue.
 
 Please remember to include everything required for us to reproduce the issue, including but not limited to a **privately accessible** repository if the exploit is complicated enough to warrant such. Oku Trade Maintainers will ask permissions to checkout the repository. All code samples shared with our Security team will only be used to verify and diagnose the issue and will not be publicly shared with anyone outside of Oku's teams. Oku's Security Team members may share information only within the Oku teams on a need-to-know basis to fix the related issue in Oku.
 
